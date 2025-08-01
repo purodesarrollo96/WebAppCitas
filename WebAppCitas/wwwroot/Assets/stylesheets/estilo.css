@@ -1,0 +1,432 @@
+﻿/*GENERALES*/
+
+.inactivo
+{
+    background-color: #dadada;
+}
+
+.fondo-blanco
+{
+    background-color: #FFFFFF;     
+}
+
+#numeroNotificacion
+{    
+    background-color: red;
+    border-radius: 1rem;
+    margin-left: -20px;
+    width: auto;
+}
+
+
+ul#menuNotificacion span
+{
+    text-transform: uppercase;
+}
+
+ul#menuNotificacion i:hover
+{
+    color:black;
+}
+
+.mini-menu span:first-child
+{
+    color:white;
+}
+
+.mini-menu a, .mini-menu i
+{
+    font-size: 1.8rem;
+}
+
+.mini-menu a
+{
+    text-decoration: none;
+}
+
+.mini-menu p
+{
+    margin:0;
+    padding:0 0.6rem;
+}
+
+.mini-menu span:hover
+{
+    color:black;
+}
+
+.mini-menu
+{
+    display: flex;
+    flex-direction: row;
+}
+
+.mini-menu .notificacion-menu
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+#lblNumTraspasos
+{
+    color:black;
+}
+
+#lblNumTraspasos:hover
+{
+    color:white;
+}
+
+#lblNotificacionPrestamos {
+    color: black;
+}
+
+#lblNotificacionPrestamos:hover {
+    color: white;
+}
+
+#lblNotificacionPacking {
+    color: black;
+}
+
+#lblNotificacionPacking:hover {
+    color: white;
+}
+
+#lblNotiVencimientoPrestamos {
+    color: black;
+}
+
+#lblNotiVencimientoPrestamos:hover {
+    color: white;
+}
+
+#lblNotificacion {
+    color: black;
+}
+
+#lblNotificacion:hover {
+    color: white;
+}
+
+.mini-menu .notificacion-menu i, .mini-menu .notificacion-menu p
+{
+    color:white;
+}
+
+.selected-row
+{
+    background-color: #e92929!important;
+    color:#FFFFFF;  
+}
+
+.selected-row:hover
+{
+    color:#000000;
+}
+
+.tamaño-xl
+{
+    width:1080px;
+}
+
+.alert {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    margin-top: -50px;
+    margin-left: -250px;
+    width: 500px;
+    z-index: 50005;
+}
+
+
+input[type="checkbox"]:focus {
+    border-color: none;
+    box-shadow: none;
+    outline: 0 none;
+    border-radius: 2px;
+    -webkit-box-shadow: none;
+    -moz-box-shadow: none;
+    box-shadow: none;
+}
+
+.checks
+{
+    display:inherit!important;
+}
+
+
+.thButton{
+    width:60px !important;
+}
+
+input[type="checkbox"] {
+            display: none;
+        }
+
+.modal-80 {
+            width: 80%;
+        }
+
+.modal-20 {
+            width: 20%;
+        }
+
+.modal-dialog {
+    margin: 100px auto;
+}
+
+
+
+
+/*==================================================
+=           divArticulos JQUERY            =
+==================================================*/
+
+#divArticulos button {
+    float: left;
+    display: inline-block;
+    background-color: #193048;
+    margin: 5px;
+    padding: 10px;
+    width: 48%;
+    height: 120px;
+    border-radius: 2px;
+}
+
+
+#divArticulos button img {
+    max-width: 30%;
+    float: left;
+    margin-right: 10px;
+}
+
+
+#divArticulos button span {
+    text-align: left;
+    display: block;
+    color: white;
+    white-space: pre; /* CSS 2.0 */
+    white-space: pre-wrap; /* CSS 2.1 */
+    white-space: pre-line; /* CSS 3.0 */
+    white-space: -pre-wrap; /* Opera 4-6 */
+    white-space: -o-pre-wrap; /* Opera 7 */
+    white-space: -moz-pre-wrap; /* Mozilla */
+    white-space: -hp-pre-wrap; /* HP */
+    word-wrap: break-word; /* IE 5+ */
+    border-radius: 2px;
+}
+
+#divArticulos button span:nth-child(2) {
+    float: right;
+    margin: inherit;
+    display: block;
+    bottom:10px;
+}
+
+
+
+
+
+/*==================================================
+***********       SOLICITAR PRESTAMOS       *********
+==================================================*/
+
+.btn-articulo{
+	width: 100%;
+}
+
+.ocultar-bullets {
+list-style:none;
+margin-left: -40px;
+margin-top:20px;
+}
+
+.imgCard {
+    height:252px !important;
+    width:336px !important;
+}
+
+/*==================================================
+***********       ARTICULO          *********
+==================================================*/
+
+
+.uploadifive-button {
+            float: left;
+            margin-right: 10px;
+        }
+
+    #queue {
+        height: 310px;
+        overflow: auto;
+        margin-bottom: 10px;
+        padding: 0 3px 3px;
+        width: 230px;
+    }
+
+
+        .container-image {
+            position: relative;
+            width: 100%;
+            max-width: 400px;
+        }
+
+            .container-image img {
+                width: 100%;
+                height: auto;
+            }
+
+            .container-image .btn-image {
+                position: absolute;
+                top: 77%;
+                left: 85%;
+                transform: translate(-50%, -50%);
+  
+                -ms-transform: translate(-50%, -50%);
+                padding: 10px;
+                border: none;
+                cursor: pointer;
+                border-radius: 5px;
+            }
+
+
+/*==================================================
+*****
+
+******       TRASPASOS          *********
+==================================================*/
+
+.caja-botones-destino
+{
+    width: 100%;
+}
+
+@media(min-width: 992px)
+{
+    .caja-botones-destino
+    {
+        padding:2rem 1.5rem;
+    }
+}
+
+.botones-destino-traspaso
+{
+    display:flex;
+    flex-direction: column;
+    align-items: center;   
+    width: 100%; 
+}
+
+@media(min-width: 992px)
+{
+    .botones-destino-traspaso
+    {
+        flex-direction: row;
+        justify-content: flex-end;
+    }
+}
+
+.botones-destino-traspaso div
+{
+    margin:1.5rem 0;
+}
+
+@media(min-width: 992px) 
+{
+    .botones-destino
+    {
+        flex-direction: row;
+        align-items: flex-end;
+        margin:0 1rem;
+    }
+
+    .botones-destino div
+    {
+        margin:0 1rem;
+    }
+
+}
+
+#traspasoPropiedades input[type="checkbox"]
+{
+    display: inherit;
+}
+
+.propiedades-contenido
+{
+    display:grid!important;    
+    align-items: center;
+    text-align: center;
+}
+
+#traspasoPropiedades table thead tr th
+{
+    text-align: center;
+}
+
+@media(min-width: 992px)
+{
+    .propiedades-contenido
+    {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .propiedades-contenido .item
+    {
+        padding:0 1rem;
+    }
+
+    .familia-destino
+    {
+        height: 100%;
+    }
+
+    .familia-origen
+    {
+        height: 100%;
+    }
+
+}
+
+#tbGenerarTras select
+{
+    margin:1 rem 0;
+}
+
+.botones-origen
+{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-around;
+}
+
+#tbRecepcionTras .select2
+{
+    width: 100%!important;
+}
+
+.leyenda
+{
+    display:flex;
+    justify-content: center;
+    margin:1rem 0;
+    color:red;
+}
+
+.semaforo
+{
+    background-color: #000000;
+    padding: 0.5rem 1.5rem;
+    border-radius: 64%;
+    margin-right: 1rem;
+}
+
+/*BAJAS MASIVAS*/
+
+#btnMostrarClave
+{
+    cursor: pointer;
+}

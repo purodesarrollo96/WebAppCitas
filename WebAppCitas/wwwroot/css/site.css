@@ -1,0 +1,50 @@
+
+
+/* EMPIEZA CODIGO PARA EL LOGIN Y REGISTRES RESPONCIVO Y EB PANTALLA COMPLETA */
+.centered-form {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.card {
+    width: 100%;
+    max-width: 400px; /* Ajusta el tamaño máximo del formulario */
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5); /* Sombra ligera SOMBREADO  */
+    border-radius: 15px;
+    padding: 5px;
+    background: white;
+}
+
+.login-card {
+    border-radius: 15px !important;
+}
+
+.card-header {
+    text-align: center; /* Centra el título */
+}
+
+@media (max-width: 576px) {
+    .card {
+        width: 90%;
+        max-width: none; /* Para permitir que se expanda más */
+    }
+}
+
+/* TERMINA CODIGO PARA EL LOGIN Y REGISTRES RESPONCIVO Y EB PANTALLA COMPLETA */
+
+
+/* START CSS LOGO */
+
+.img-logo{
+    width: 75%;
+}
+
+.card-header {
+
+}
+
+/* END CSS LOGO */

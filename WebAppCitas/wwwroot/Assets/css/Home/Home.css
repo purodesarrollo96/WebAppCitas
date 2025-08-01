@@ -1,0 +1,44 @@
+﻿body {
+}
+
+
+.Bienvenida {
+    color: blanchedalmond !important;
+}
+
+.mb-4, p
+{
+    color:#ffffff;
+}
+
+/* ############## DISEÑO RESPONSIVO DE LO QUE SE MUESTRA EN EL HOME, AL INIAR SESION ############## */
+/* RESPONSIVO PARA PANTALLA EN LOS TELEFONOS */
+@media (max-width: 576px){
+    .card_bienvenida {
+        width 90%;
+        max-width: none;
+        background-color: white;
+        border-radius: 15px;
+    }
+    .card-text {
+        color: #000000;
+    }
+}
+
+/* RESPONSIVO PARA PANTALLA EN LA PC */
+.card_bienvenida {
+    width 90%;
+    max-width: none;
+    background-color: white;
+    border-radius: 15px;
+}
+
+
+.lorems{
+    text-align: center;
+    color: #ffffff;
+}
+
+.card-text{
+    color: #000000;
+}

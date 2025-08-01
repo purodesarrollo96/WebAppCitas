@@ -1,0 +1,49 @@
+﻿@using System.Security.Claims;
+@using static WebAppCitas.ViewModels.Entidades
+
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+@model List<WebAppCitas.ViewModels.Entidades.MenuItem>
+
+@section Sidebar {
+
+    @await Html.PartialAsync("_SidebarMenu", Model)
+
+}
+
+
+
+<div class="text-center">
+    @if (User.Identity.IsAuthenticated)
+    {
+        var nombreUsuario = User.Claims.FirstOrDefault(c => c.Type == ClaimTypes.Name)?.Value;
+        <h1 class="display-4 Bienvenida">Bienvenid@@ @nombreUsuario</h1>
+    }
+    @* <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p> *@
+</div>
+
+
+<section class="text-bienvenida d-flex justify-content-center">
+    <div class="row">
+        <div class="col-sm-6 mb-3 mb-sm-0">
+            <div class="card_bienvenida">
+                <div class="card-body">
+                    <h5 class="card-title">Ajenda tu cita ahora mismo</h5>
+                    <p class="card-text">Conoce nuestros horarios disponibles agendando una cita.</p>
+                    <a href="#" class="btn btn-primary">Agendar</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-6">
+            <div class="card_bienvenida">
+                <div class="card-body">
+                    <h5 class="card-title">Nustros servicios</h5>
+                    <p class="card-text">Consulta nuestros servicios.</p>
+                    <a href="#" class="btn btn-primary">Consutar</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

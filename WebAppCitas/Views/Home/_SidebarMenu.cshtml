@@ -1,0 +1,37 @@
+﻿
+
+@using static WebAppCitas.ViewModels.Entidades
+@model List<MenuItem>
+
+
+            <div class="p-4 pt-5">
+                <a href="#" class="img logo rounded-circle mb-5" style="background-image: url(/assets/sidebar_01/images/logo.jpg);"></a>
+                <ul class="list-unstyled components mb-5">
+                    @foreach (var item in Model)
+                    {
+                        if (item.Hijos.Any())
+                        {
+                            <li>
+                                <a href="#submenu_@item.Id" data-toggle="collapse" class="dropdown-toggle tam-home">@item.Descripcion</a>
+                                <ul class="collapse list-unstyled" id="submenu_@item.Id">
+                                    @foreach (var sub in item.Hijos)
+                                    {
+                                        <li><a class="tam-home" href="@sub.Url">@sub.Descripcion</a></li>
+                                    }
+                                </ul>
+                            </li>
+                        }
+                        else
+                        {
+                            <li><a class="tam-home" href="@item.Url">@item.Descripcion</a></li>
+                        }
+                    }
+                    <li><a class="tam-home" asp-controller="Home" asp-action="Salir">Cerrar sesión</a></li>
+                </ul>
+                <div class="footer-fo">
+                    <p>
+                        Copyright &copy;<script>document.write(new Date().getFullYear());</script>
+            Proyecto desarrollado por <a href="https://tecnologiasanchez.com.mx" target="_blank">tecnologiasanchez</a>
+                    </p>
+                </div>
+            </div>

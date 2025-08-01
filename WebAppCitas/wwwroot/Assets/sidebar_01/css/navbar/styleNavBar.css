@@ -1,0 +1,13 @@
+﻿body {
+}
+
+
+.navbar-var{
+    margin-top: -30px;
+}
+
+@media only screen and (max-width: 768px) {
+    .navbar-var {
+        margin-top: 5px;
+    }
+}

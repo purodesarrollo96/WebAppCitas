@@ -1,0 +1,72 @@
+﻿@model WebAppCitas.ViewModels.LoginVM;
+@{
+    Layout = null;
+}
+
+<html lang="en">
+<head>
+    <title>Login</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/x-icon" href="~/img/login/RS_ICO_01.ico">
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+
+<body class="rs-respo">
+
+    <div class="centered-form">
+
+            <div class="card login-card">
+                <div class="card-header">
+                    <img class="img-logo" src="~/img/login/Logo_rs_01.png" alt="Alternate Text" />
+                </div>
+
+                <div class="card-body">
+
+                    <form asp-controller="Register" asp-action="Login" method="post">
+                        <input class="form-control mb-3" type="text" placeholder="Nombre" required asp-for="Nombre" />
+                        <input class="form-control mb-3" type="password" placeholder="Contraseña" required asp-for="Llave" />
+
+                        <div class="d-grid gap-2 mb-3">
+                            <button class="btn btn-primary" type="submit">Iniciar Sesion</button>
+                        </div>
+
+                        @if (ViewData["Mensaje"] != null)
+                        {
+                            <div class="alert alert-danger" role="alert">
+                                @ViewData["Mensaje"]
+                            </div>
+                        }
+                        ¿No tienes una cuenta? <a asp-controller="Register" asp-action="Registro">Crear cuenta</a>/>
+                    </form>
+
+                </div>
+            </div>
+        
+    </div>
+
+    @* SIDEBAR_01  *@
+    <script src="~/Assets/sidebar_01/js/jquery.min.js"></script>
+    <script src="~/Assets/sidebar_01/js/popper.js"></script>
+    <script src="~/Assets/sidebar_01/js/bootstrap.min.js"></script>
+    <script src="~/Assets/sidebar_01/js/main.js"></script>
+
+    <!-- Script js para el envio de alertas con SweepAlert -->
+    <script src="~/Assets/js/AlertaSweepAlert/Login.js" type="text/javascript"></script>
+
+    <!-- REFERENCIAS JS PARA SWEEPALERT DESCRAGADOS DESDE NUGEST  -->
+    <!-- <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script> -->
+    <script src="~/Assets/SweetAlert/js/sweetalert2.all.min.js"></script>
+    <script src="~/Assets/SweetAlert/js/sweetalert2.min.js"></script>
+
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+
+    <script src="~/js/validaciones.js"></script>
+
+</body>
+</html>
